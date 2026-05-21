@@ -1,0 +1,7 @@
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.csproj.AssemblyReference.cache
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.GeneratedMSBuildEditorConfig.editorconfig
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.AssemblyInfoInputs.cache
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.AssemblyInfo.cs
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.csproj.CoreCompileInputs.cache
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.MvcApplicationPartsAssemblyInfo.cs
+D:\repos\webhookBug\obj\Debug\net8.0\webhookBug.MvcApplicationPartsAssemblyInfo.cache
